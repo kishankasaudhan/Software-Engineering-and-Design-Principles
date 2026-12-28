@@ -23,7 +23,7 @@ Backend: Node.js, Express.js
 
 Database: PostgreSQL
 
-Architecture:** REST API with Role-Based Access Control (RBAC)
+Architecture: REST API with Role-Based Access Control (RBAC)
 
 ## Project Design
 
